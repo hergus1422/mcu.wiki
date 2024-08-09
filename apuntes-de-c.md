@@ -11,7 +11,7 @@ If you know C, you will have no problem learning other popular programming langu
 C is very fast, compared to other programming languages, like [Java](https://www.w3schools.com/java/default.asp) and [Python](https://www.w3schools.com/python/default.asp)
 C is very versatile; it can be used in both applications and technologies
 
-Difference between C and [C++](https://www.w3schools.com/cpp/default.asp)
+# Difference between C and [C++](https://www.w3schools.com/cpp/default.asp)
 C++ was developed as an extension of C, and both languages have almost the same syntax
 The main difference between C and C++ is that C++ support classes and objects, while C does not
 Get Started
