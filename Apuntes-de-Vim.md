@@ -11,3 +11,6 @@ x: move the cursor until it is on the top of the character to be deleted press t
 
 # Insert text
 i: --
+
+# bookmark
+[info](https://danielmiessler.com/p/vim/)
